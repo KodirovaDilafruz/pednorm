@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "PedNorm: covariate-conditional feature normalization for tabular clinical data"
+message: "If you use this software, please cite the accompanying article."
+type: software
+authors:
+  - family-names: Nazirova
+    given-names: Elmira Sh.
+    affiliation: "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"
+  - family-names: Qodirova
+    given-names: Dilafruz A.
+    affiliation: "Tashkent University of Information Technologies named after Muhammad al-Khwarizmi"
+    email: kodirovadilafruz487@gmail.com
+license: MIT
+repository-code: "https://github.com/<username>/pednorm"
